@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 5vw 4rem;max-width:1180px;background:#fff9eb;color:#232242;font:18px/1.55 ui-rounded,'Avenir Next','Trebuchet MS',Arial,sans-serif}
+header,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 0}
+header{border-bottom:2px solid;font-weight:bold;font-size:16px}
+a{color:#165648;text-underline-offset:4px}
+h1,h2{line-height:1.13;letter-spacing:-.03em}
+h1{font-size:clamp(28px,4vw,48px);margin:26px 0 16px}
+h2{font-size:1.35em;margin:1.3em 0 .4em}
+p{margin:.4em 0 1em}
+aside{padding:14px 18px;background:#ffedbb;border-radius:12px}
+li{margin:8px 0}li::marker{font-weight:bold;color:#943e22}
+:focus-visible{outline:4px solid #ec7146;outline-offset:3px}
+.guide{display:grid;grid-template-columns:235px minmax(0,1fr);gap:4vw}
+nav{position:sticky;top:10px;align-self:start;max-height:95vh;overflow:auto;padding:12px 4px;font-size:16px}
+nav a{display:block;padding:7px 4px;text-decoration:none}
+nav a:hover,nav a.active{background:#ffcf53;color:#232242;border-radius:6px}
+section{scroll-margin:20px;border-bottom:2px solid;padding:0 0 2em}
+section img{float:right;width:30%;margin:12px}
+button,select,.watch{font:inherit;font-weight:bold;background:#fffdf6;border:2px solid #232242;border-radius:24px;padding:8px 15px;color:inherit;cursor:pointer}
+button:last-child,.watch{background:#ffcf53}
+button:disabled{opacity:.42;cursor:default}
+figure{margin:0}figure img,video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#232242;border-radius:12px}
+figure{max-width:min(100%,115vh);margin:auto}
+.slide{max-width:800px;margin:auto}.slide h2{margin-top:18px}
+.slide p{white-space:pre-wrap}
+small{display:block;color:#943e22;font-weight:bold;margin:1.5em 0 .3em}
+@media(max-width:760px){.guide{display:block}nav{position:static;max-height:none;columns:2;column-gap:12px}nav a{break-inside:avoid}body{font-size:17px}header,.controls{font-size:15px;gap:5px}button,select{padding:9px 10px}section img{width:26%}}
+@media print{body{padding:0;background:white;color:black}header,nav,.links,.controls{display:none}.guide{display:block}section{break-before:page;border:none}section:first-child{break-before:auto}}
